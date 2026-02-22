@@ -1,0 +1,44 @@
+body {
+  background-color: #f8f9fa;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+.panel {
+  height: calc(100vh - 140px);
+  overflow-y: auto;
+}
+
+.preview-card {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  font-family: Georgia, serif;
+  min-height: 100%;
+}
+
+.preview-card h2 {
+  font-size: 1.6rem;
+  color: #2c3e50;
+}
+
+.preview-card h5 {
+  font-size: 1rem;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.preview-card h6 {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #777;
+}
+
+.preview-card hr {
+  border-color: #ccc;
+}
