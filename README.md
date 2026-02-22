@@ -88,4 +88,4 @@ I'm a junior at BYU-Idaho studying web development, comfortable with Angular and
 
 ---
 
-*Made with ☕ and a desire to learn React the right way — by building something real.*
+*Made with a desire to learn React the right way — by building something real.*
